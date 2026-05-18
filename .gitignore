@@ -1,0 +1,13 @@
+build/
+install/
+log/
+.colcon/
+**/__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# draw.io
+.drawio/
+*.drawio.bkp
